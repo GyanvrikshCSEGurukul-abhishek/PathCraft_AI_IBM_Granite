@@ -1,0 +1,111 @@
+course_id,title,domain,level,duration_weeks,skills_covered,prerequisites,platform,url
+CRS-101,"Python for Data Science, AI & Development",AI & Machine Learning,Beginner,4,"Python, Pandas, NumPy, Jupyter, REST APIs",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-102,Machine Learning with Python,AI & Machine Learning,Intermediate,6,"Scikit-learn, Regression, Classification, Clustering",Basic AI concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-103,Deep Learning Fundamentals with Keras,AI & Machine Learning,Intermediate,5,"Neural Networks, CNN, RNN, Keras, TensorFlow",Basic AI concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-104,Generative AI & Prompt Engineering Basics,AI & Machine Learning,Beginner,3,"LLMs, Prompt Design, IBM Granite, Ethics",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-105,Building RAG Agents with watsonx.ai,AI & Machine Learning,Advanced,5,"RAG, Vector Databases, Embeddings, LangChain",Intermediate AI & Machine Learning experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-106,Natural Language Processing Essentials,AI & Machine Learning,Intermediate,8,"Tokenization, TF-IDF, Word2Vec, Transformers",Basic AI concepts,NPTEL,https://nptel.ac.in
+CRS-107,Computer Vision & Image Processing,AI & Machine Learning,Intermediate,6,"OpenCV, Object Detection, YOLO, Image Segmentation",Basic AI concepts,Coursera,https://coursera.org
+CRS-108,Reinforcement Learning Foundations,AI & Machine Learning,Advanced,8,"Markov Decision Processes, Q-Learning, Policy Gradients",Intermediate AI & Machine Learning experience,NPTEL,https://nptel.ac.in
+CRS-109,Applied Data Science Capstone,AI & Machine Learning,Advanced,4,"End-to-End ML Pipeline, Model Deployment, Dashboards",Intermediate AI & Machine Learning experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-110,MLOps & Model Deployment on Cloud,AI & Machine Learning,Advanced,5,"Docker, CI/CD for ML, Model Monitoring, IBM Cloud",Intermediate AI & Machine Learning experience,Coursera,https://coursera.org
+CRS-111,Mathematics for Machine Learning,AI & Machine Learning,Beginner,6,"Linear Algebra, Calculus, Probability, Statistics",None,NPTEL,https://nptel.ac.in
+CRS-112,"HTML5, CSS3 & Responsive Web Design",Frontend Development,Beginner,4,"Semantic HTML, Flexbox, CSS Grid, Media Queries",None,freeCodeCamp,https://freecodecamp.org
+CRS-113,Modern JavaScript (ES6+) Mastery,Frontend Development,Beginner,5,"DOM Manipulation, Async/Await, Fetch API, Closures",None,freeCodeCamp,https://freecodecamp.org
+CRS-114,Version Control with Git & GitHub,Frontend Development,Beginner,2,"Git Branching, Pull Requests, Merge Conflicts, Workflows",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-115,React.js Frontend Architecture,Frontend Development,Intermediate,6,"Components, Hooks, State Management, React Router",Basic Frontend concepts,Meta / Coursera,https://coursera.org
+CRS-116,TypeScript for Scalable Web Apps,Frontend Development,Intermediate,4,"Static Typing, Interfaces, Generics, TS Config",Basic Frontend concepts,Microsoft Learn,https://learn.microsoft.com
+CRS-117,Next.js Full-Stack Frontend,Frontend Development,Advanced,5,"SSR, SSG, App Router, API Routes, Performance",Intermediate Frontend Development experience,Vercel Docs / YouTube,https://nextjs.org
+CRS-118,Tailwind CSS Rapid UI Styling,Frontend Development,Beginner,2,"Utility Classes, Responsive Layouts, Dark Mode",None,freeCodeCamp,https://freecodecamp.org
+CRS-119,Web Accessibility (WCAG) & SEO,Frontend Development,Intermediate,3,"ARIA Roles, Screen Readers, Core Web Vitals",Basic Frontend concepts,Google Web.dev,https://web.dev
+CRS-120,Frontend Testing with Jest & Cypress,Frontend Development,Intermediate,4,"Unit Testing, E2E Testing, Mocking APIs",Basic Frontend concepts,Coursera,https://coursera.org
+CRS-121,State Management with Redux Toolkit,Frontend Development,Advanced,3,"Global Store, Slices, Thunks, RTK Query",Intermediate Frontend Development experience,freeCodeCamp,https://freecodecamp.org
+CRS-122,Progressive Web Apps (PWA) Engineering,Frontend Development,Advanced,4,"Service Workers, Offline Caching, Web Manifest",Intermediate Frontend Development experience,Google Web.dev,https://web.dev
+CRS-123,Python Backend with Flask & FastAPI,Backend Development,Beginner,4,"REST APIs, Routing, Pydantic, JSON, Authentication",None,freeCodeCamp,https://freecodecamp.org
+CRS-124,Node.js & Express.js API Development,Backend Development,Beginner,5,"Event Loop, Middleware, Express Router, JWT",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-125,Relational Databases & SQL Mastery,Backend Development,Beginner,4,"PostgreSQL, MySQL, Joins, Indexing, Normalization",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-126,NoSQL Databases with MongoDB & Firebase,Backend Development,Intermediate,4,"Document Stores, Aggregation Pipelines, Firestore",Basic Backend concepts,MongoDB University,https://learn.mongodb.com
+CRS-127,Java Spring Boot Microservices,Backend Development,Intermediate,8,"Spring MVC, JPA, Hibernate, RESTful Microservices",Basic Backend concepts,NPTEL,https://nptel.ac.in
+CRS-128,"Authentication, OAuth2 & Web Security",Backend Development,Intermediate,3,"JWT, OAuth 2.0, Hashing, CORS, CSRF Protection",Basic Backend concepts,OWASP / Coursera,https://coursera.org
+CRS-129,Docker & Containerization Essentials,Backend Development,Intermediate,3,"Dockerfile, Docker Compose, Images, Volumes",Basic Backend concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-130,System Design & Distributed Caching,Backend Development,Advanced,6,"Load Balancing, Redis, Message Queues, Kafka",Intermediate Backend Development experience,NPTEL,https://nptel.ac.in
+CRS-131,GraphQL API Design & Implementation,Backend Development,Intermediate,3,"Schemas, Queries, Mutations, Resolvers",Basic Backend concepts,Apollo Tutorials,https://apollographql.com
+CRS-132,API Testing & Documentation with Postman,Backend Development,Beginner,2,"OpenAPI/Swagger, Automated Collections, Mock Servers",None,Postman Academy,https://academy.postman.com
+CRS-133,Serverless Backend on IBM Cloud,Backend Development,Advanced,4,"Cloud Functions, Event Triggers, API Gateway",Intermediate Backend Development experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-134,Dart Programming Language Fundamentals,Mobile App Development,Beginner,3,"Dart Syntax, OOP, Null Safety, Futures, Streams",None,Flutter Dev,https://dart.dev
+CRS-135,Flutter Cross-Platform App Development,Mobile App Development,Beginner,6,"Widgets, Layouts, Navigation, Material Design",None,Google / Coursera,https://coursera.org
+CRS-136,Firebase Integration for Mobile Apps,Mobile App Development,Intermediate,4,"Firebase Auth, Cloud Firestore, Push Notifications",Basic Mobile concepts,Firebase Docs,https://firebase.google.com
+CRS-137,Flutter State Management (Provider & Bloc),Mobile App Development,Intermediate,4,"Clean Architecture, Provider, Bloc, Riverpod",Basic Mobile concepts,Flutter Dev,https://docs.flutter.dev
+CRS-138,Android Development with Kotlin,Mobile App Development,Intermediate,6,"Jetpack Compose, ViewModel, Room DB, Coroutines",Basic Mobile concepts,Google Developers,https://developer.android.com
+CRS-139,Mobile App UI Animations & Custom Painters,Mobile App Development,Advanced,3,"Implicit/Explicit Animations, Hero, CustomPaint",Intermediate Mobile App Development experience,Flutter Dev,https://docs.flutter.dev
+CRS-140,REST API & Offline Storage in Mobile Apps,Mobile App Development,Intermediate,3,"HTTP/Dio, SQLite, Hive, Local Caching",Basic Mobile concepts,freeCodeCamp,https://freecodecamp.org
+CRS-141,"App Testing, Debugging & Performance",Mobile App Development,Intermediate,3,"Widget Testing, Memory Profiling, APK Optimization",Basic Mobile concepts,Google Developers,https://developer.android.com
+CRS-142,Publishing Android & iOS Apps,Mobile App Development,Beginner,2,"App Signing, Play Console, Store Listing, ASO",None,Google Play Academy,https://playacademy.exceedlms.com
+CRS-143,React Native Mobile Essentials,Mobile App Development,Intermediate,5,"Native Components, Expo, Navigation, Device APIs",Basic Mobile concepts,Meta / Coursera,https://coursera.org
+CRS-144,Mobile App Security Best Practices,Mobile App Development,Advanced,3,"Secure Storage, SSL Pinning, Code Obfuscation",Intermediate Mobile App Development experience,OWASP Mobile,https://owasp.org
+CRS-145,Cybersecurity Fundamentals,Cybersecurity,Beginner,4,"CIA Triad, Threat Landscape, Malware, Governance",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-146,Computer Networks & TCP/IP Protocols,Cybersecurity,Beginner,6,"OSI Model, DNS, HTTP/S, Subnetting, Wireshark",None,NPTEL,https://nptel.ac.in
+CRS-147,Linux Command Line & Shell Scripting,Cybersecurity,Beginner,4,"Bash, File Permissions, Process Management, SSH",None,Linux Foundation,https://training.linuxfoundation.org
+CRS-148,Network Security & Firewall Configuration,Cybersecurity,Intermediate,5,"IDS/IPS, VPNs, Firewalls, Zero Trust Architecture",Basic Cybersecurity concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-149,Ethical Hacking & Penetration Testing,Cybersecurity,Intermediate,6,"Reconnaissance, Vulnerability Scanning, Metasploit",Basic Cybersecurity concepts,EC-Council / Coursera,https://coursera.org
+CRS-150,Web Application Security (OWASP Top 10),Cybersecurity,Intermediate,5,"SQL Injection, XSS, Burp Suite, Broken Auth",Basic Cybersecurity concepts,PortSwigger Academy,https://portswigger.net/web-security
+CRS-151,Cryptography & PKI Essentials,Cybersecurity,Intermediate,6,"Symmetric/Asymmetric Encryption, TLS, Digital Signatures",Basic Cybersecurity concepts,NPTEL,https://nptel.ac.in
+CRS-152,Security Operations Center (SOC) Analyst Prep,Cybersecurity,Advanced,6,"SIEM, Log Analysis, Incident Response, Threat Hunting",Intermediate Cybersecurity experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-153,Cloud Security Fundamentals,Cybersecurity,Intermediate,4,"IAM Policies, Data Encryption, Compliance, Cloud Posture",Basic Cybersecurity concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-154,Digital Forensics & Malware Analysis,Cybersecurity,Advanced,5,"Disk Forensics, Memory Dumps, Static/Dynamic Analysis",Intermediate Cybersecurity experience,Coursera,https://coursera.org
+CRS-155,"Governance, Risk & Compliance (GRC)",Cybersecurity,Beginner,3,"ISO 27001, GDPR, Risk Assessment, Security Audits",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-156,Introduction to Cloud Computing,Cloud Computing & DevOps,Beginner,3,"IaaS, PaaS, SaaS, Hybrid Cloud, Virtualization",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-157,IBM Cloud Essentials & Services,Cloud Computing & DevOps,Beginner,3,"IAM, VPC, Cloud Object Storage, Watson Services",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-158,Linux & Networking for Cloud Engineers,Cloud Computing & DevOps,Beginner,4,"Systemd, Networking Tools, Firewalls, Storage",None,Linux Foundation,https://training.linuxfoundation.org
+CRS-159,Containers & Kubernetes Essentials,Cloud Computing & DevOps,Intermediate,5,"Pods, Deployments, Services, Helm, OpenShift",Basic Cloud concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-160,CI/CD Pipelines with GitHub Actions & Jenkins,Cloud Computing & DevOps,Intermediate,4,"Automated Builds, Testing Pipelines, Artifacts",Basic Cloud concepts,Coursera,https://coursera.org
+CRS-161,Infrastructure as Code with Terraform,Cloud Computing & DevOps,Intermediate,4,"HCL, Providers, State Management, Cloud Provisioning",Basic Cloud concepts,HashiCorp Learn,https://developer.hashicorp.com
+CRS-162,Cloud Monitoring & Observability,Cloud Computing & DevOps,Intermediate,3,"Prometheus, Grafana, LogDNA, Alerts, SLAs",Basic Cloud concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-163,AWS Cloud Practitioner Foundations,Cloud Computing & DevOps,Beginner,4,"EC2, S3, RDS, Lambda, IAM, Billing",None,AWS Skill Builder,https://explore.skillbuilder.aws
+CRS-164,DevSecOps: Automating Security in CI/CD,Cloud Computing & DevOps,Advanced,4,"SAST, DAST, Container Scanning, Secrets Management",Intermediate Cloud Computing & DevOps experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-165,Site Reliability Engineering (SRE) Basics,Cloud Computing & DevOps,Advanced,5,"Error Budgets, Incident Management, Postmortems",Intermediate Cloud Computing & DevOps experience,Google / Coursera,https://coursera.org
+CRS-166,Serverless Architecture & Microservices,Cloud Computing & DevOps,Advanced,4,"Event-Driven Design, API Gateways, Auto-scaling",Intermediate Cloud Computing & DevOps experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-167,Data Analytics Essentials,Data Analytics & BI,Beginner,3,"Data Lifecycle, Descriptive Stats, Data Cleaning",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-168,Microsoft Excel for Data Analysis,Data Analytics & BI,Beginner,3,"Pivot Tables, VLOOKUP/XLOOKUP, Power Query, Charts",None,Coursera,https://coursera.org
+CRS-169,SQL for Data Analytics,Data Analytics & BI,Beginner,4,"Window Functions, CTEs, Subqueries, Aggregations",None,Mode Analytics,https://mode.com/sql-tutorial
+CRS-170,Python Data Analysis with Pandas & NumPy,Data Analytics & BI,Intermediate,5,"DataFrames, Missing Data, GroupBy, Time Series",Basic Data concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-171,Data Visualization with Power BI,Data Analytics & BI,Intermediate,4,"DAX, Data Modeling, Interactive Reports, KPIs",Basic Data concepts,Microsoft Learn,https://learn.microsoft.com
+CRS-172,Tableau Business Intelligence Fundamentals,Data Analytics & BI,Intermediate,4,"Calculated Fields, Dashboards, Storytelling with Data",Basic Data concepts,Tableau / Coursera,https://coursera.org
+CRS-173,Statistical Inference & A/B Testing,Data Analytics & BI,Intermediate,6,"Hypothesis Testing, P-Values, Confidence Intervals",Basic Data concepts,NPTEL,https://nptel.ac.in
+CRS-174,ETL Pipelines & Data Warehousing,Data Analytics & BI,Advanced,5,"Star Schema, Snowflake Schema, Apache Airflow Basics",Intermediate Data Analytics & BI experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-175,Big Data Fundamentals with Spark,Data Analytics & BI,Advanced,5,"PySpark, RDDs, Distributed Data Processing",Intermediate Data Analytics & BI experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-176,Business Analytics & KPI Strategy,Data Analytics & BI,Beginner,4,"Cohort Analysis, Churn Metrics, Funnel Optimization",None,NPTEL,https://nptel.ac.in
+CRS-177,Data Storytelling & Executive Presentations,Data Analytics & BI,Beginner,2,"Visual Hierarchy, Insight Framing, Report Design",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-178,Enterprise Design Thinking Practitioner,UI/UX Design,Beginner,3,"Empathy Maps, User Personas, As-Is Scenarios, Ideation",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-179,UI/UX Design Foundations,UI/UX Design,Beginner,4,"User-Centered Design, Information Architecture, Sitemaps",None,Google / Coursera,https://coursera.org
+CRS-180,Figma UI Design & Prototyping Mastery,UI/UX Design,Beginner,4,"Auto Layout, Components, Variants, Interactive Prototypes",None,Figma Learn,https://help.figma.com
+CRS-181,User Research & Usability Testing,UI/UX Design,Intermediate,4,"User Interviews, Surveys, Heuristic Evaluation, A/B Tests",Basic UI/UX concepts,Google / Coursera,https://coursera.org
+CRS-182,"Typography, Color Theory & Visual Hierarchy",UI/UX Design,Beginner,3,"Grid Systems, Contrast, Font Pairing, White Space",None,Coursera,https://coursera.org
+CRS-183,Design Systems & Component Libraries,UI/UX Design,Intermediate,4,"Design Tokens, Documentation, Accessibility Standards",Basic UI/UX concepts,Figma Learn,https://help.figma.com
+CRS-184,Mobile-First & Responsive UX Patterns,UI/UX Design,Intermediate,3,"Thumb Zones, Gestures, Navigation Bars, Micro-interactions",Basic UI/UX concepts,Interaction Design Foundation,https://interaction-design.org
+CRS-185,UX Writing & Microcopy,UI/UX Design,Beginner,2,"Onboarding Flows, Error Messages, Clear CTAs",None,Google UX,https://coursera.org
+CRS-186,Accessibility in Digital Product Design,UI/UX Design,Intermediate,3,"WCAG Contrast, Screen Reader Flow, Inclusive Design",Basic UI/UX concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-187,Portfolio Case Study Creation for Designers,UI/UX Design,Intermediate,3,"Problem Framing, Wireframes to High-Fidelity, Metrics",Basic UI/UX concepts,Google / Coursera,https://coursera.org
+CRS-188,AI-Assisted UI Prototyping & Workflows,UI/UX Design,Advanced,3,"Generative Wireframing, Rapid Iteration, Design Handoff",Intermediate UI/UX Design experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-189,Blockchain Essentials,Blockchain & Web3,Beginner,3,"Distributed Ledgers, Consensus, Hashing, Smart Contracts",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-190,Cryptography for Blockchain Systems,Blockchain & Web3,Beginner,5,"SHA-256, Merkle Trees, Elliptic Curve Cryptography",None,NPTEL,https://nptel.ac.in
+CRS-191,Ethereum & Solidity Smart Contracts,Blockchain & Web3,Intermediate,6,"EVM, Solidity Syntax, Gas Optimization, Remix IDE",Basic Blockchain concepts,Alchemy University,https://university.alchemy.com
+CRS-192,Hyperledger Fabric Enterprise Blockchain,Blockchain & Web3,Intermediate,5,"Permissioned Networks, Chaincode, Channels, Peers",Basic Blockchain concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-193,Decentralized Applications (dApps) with Web3.js,Blockchain & Web3,Intermediate,5,"Ethers.js, MetaMask Integration, Wallet Connect",Basic Blockchain concepts,Alchemy University,https://university.alchemy.com
+CRS-194,Smart Contract Security & Auditing,Blockchain & Web3,Advanced,5,"Reentrancy, Integer Overflow, Access Control, Auditing",Intermediate Blockchain & Web3 experience,OpenZeppelin / Coursera,https://coursera.org
+CRS-195,Tokenomics & DeFi Protocols,Blockchain & Web3,Intermediate,4,"ERC-20, ERC-721, Liquidity Pools, AMMs",Basic Blockchain concepts,Coursera,https://coursera.org
+CRS-196,Hardhat & Foundry Development Workflow,Blockchain & Web3,Intermediate,4,"Local Testnets, Unit Testing Contracts, Deployment",Basic Blockchain concepts,Alchemy University,https://university.alchemy.com
+CRS-197,IPFS & Decentralized Storage,Blockchain & Web3,Beginner,2,"Content Addressing, Pinning, NFT Metadata Storage",None,Protocol Labs,https://docs.ipfs.tech
+CRS-198,Layer 2 Scaling & Zero-Knowledge Basics,Blockchain & Web3,Advanced,5,"Rollups, Sidechains, zk-SNARKs Overview",Intermediate Blockchain & Web3 experience,Coursera,https://coursera.org
+CRS-199,Enterprise Blockchain Use Cases,Blockchain & Web3,Beginner,3,"Supply Chain Traceability, Digital Identity, Trade Finance",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-200,Internet of Things (IoT) Fundamentals,IoT & Embedded Systems,Beginner,3,"Sensors, Actuators, Edge Devices, IoT Architecture",None,IBM SkillsBuild,https://skillsbuild.org
+CRS-201,C Programming for Embedded Systems,IoT & Embedded Systems,Beginner,6,"Pointers, Bitwise Operations, Memory Management",None,NPTEL,https://nptel.ac.in
+CRS-202,Arduino & ESP32 Prototyping,IoT & Embedded Systems,Beginner,4,"GPIO, PWM, ADC, Wi-Fi/Bluetooth Communication",None,Coursera,https://coursera.org
+CRS-203,IoT Communication Protocols (MQTT & HTTP),IoT & Embedded Systems,Intermediate,3,"MQTT Broker, Pub/Sub Model, CoAP, LoRaWAN",Basic IoT concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-204,Raspberry Pi & Embedded Linux,IoT & Embedded Systems,Intermediate,5,"Python on Pi, Camera Modules, Edge Computing",Basic IoT concepts,Coursera,https://coursera.org
+CRS-205,Connecting IoT Devices to IBM Cloud,IoT & Embedded Systems,Intermediate,4,"Node-RED, Device Twin, Real-Time Telemetry Dashboards",Basic IoT concepts,IBM SkillsBuild,https://skillsbuild.org
+CRS-206,Real-Time Operating Systems (RTOS),IoT & Embedded Systems,Advanced,6,"FreeRTOS, Task Scheduling, Semaphores, Interrupts",Intermediate IoT & Embedded Systems experience,NPTEL,https://nptel.ac.in
+CRS-207,Edge AI & TinyML on Microcontrollers,IoT & Embedded Systems,Advanced,5,"TensorFlow Lite Micro, On-Device Inference, Audio/Vision",Intermediate IoT & Embedded Systems experience,Coursera,https://coursera.org
+CRS-208,IoT Security & Firmware Protection,IoT & Embedded Systems,Advanced,4,"Device Provisioning, TLS for IoT, OTA Updates",Intermediate IoT & Embedded Systems experience,IBM SkillsBuild,https://skillsbuild.org
+CRS-209,PCB Design Basics with KiCad,IoT & Embedded Systems,Intermediate,4,"Schematics, Footprint Routing, Gerber Files",Basic IoT concepts,freeCodeCamp / YouTube,https://kicad.org
+CRS-210,Industrial IoT (IIoT) & Smart Sensors,IoT & Embedded Systems,Intermediate,5,"Modbus, Predictive Telemetry, Smart Grid Basics",Basic IoT concepts,NPTEL,https://nptel.ac.in

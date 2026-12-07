@@ -1,0 +1,111 @@
+milestone_id,domain,level,week_number,module_title,learning_objectives,mini_project_task,recommended_course_ids
+RM-501,AI & Machine Learning,Beginner,1,Python & Data Foundations,"Master Python syntax, NumPy arrays, and Pandas DataFrames",Clean and analyze an Indian retail sales CSV dataset,"CRS-101, CRS-111"
+RM-502,AI & Machine Learning,Beginner,2,Exploratory Data Analysis & Visualization,Learn statistical summaries and Matplotlib/Seaborn charts,Build an automated EDA report notebook,CRS-101
+RM-503,AI & Machine Learning,Beginner,3,Supervised Learning Basics,Understand Linear/Logistic Regression and Decision Trees,Predict house prices using Scikit-learn,CRS-102
+RM-504,AI & Machine Learning,Beginner,4,Generative AI & Prompt Engineering,"Explore LLMs, prompt structuring, and IBM Granite models",Design a multi-step study assistant prompt in watsonx.ai,CRS-104
+RM-505,AI & Machine Learning,Intermediate,1,Classification & Model Evaluation,"Master Random Forest, XGBoost, Confusion Matrix, and ROC-AUC",Build a customer churn prediction classifier,CRS-102
+RM-506,AI & Machine Learning,Intermediate,2,Unsupervised Learning & Feature Engineering,"Apply K-Means clustering, PCA, and feature scaling",Segment e-commerce customers into behavioral clusters,CRS-102
+RM-507,AI & Machine Learning,Intermediate,3,Neural Networks & Deep Learning,Build multi-layer perceptrons and CNNs using Keras,Classify handwritten digits and plant leaf diseases,CRS-103
+RM-508,AI & Machine Learning,Intermediate,4,Natural Language Processing & Embeddings,"Learn tokenization, TF-IDF, and dense vector embeddings",Build a semantic resume-to-job matcher,CRS-106
+RM-509,AI & Machine Learning,Advanced,1,Retrieval-Augmented Generation (RAG),Integrate vector databases (ChromaDB) with IBM Granite,Develop a grounded PDF Q&A assistant on watsonx.ai,CRS-105
+RM-510,AI & Machine Learning,Advanced,2,Agentic AI Workflows & Tool Calling,Build multi-step reasoning agents with memory and feedback loops,Create an adaptive course pathway planner agent,"CRS-105, CRS-109"
+RM-511,AI & Machine Learning,Advanced,3,"MLOps, Containerization & Deployment",Package models with Docker and deploy REST inference APIs,Deploy a containerized ML/AI web app on IBM Cloud,CRS-110
+RM-512,Frontend Development,Beginner,1,Semantic HTML5 & Modern CSS3,"Master document structure, Flexbox, and CSS Grid layouts",Build a responsive personal portfolio landing page,CRS-112
+RM-513,Frontend Development,Beginner,2,Tailwind CSS & Responsive UI,Implement mobile-first utility styling and dark mode,Clone a modern SaaS pricing and dashboard page,CRS-118
+RM-514,Frontend Development,Beginner,3,JavaScript (ES6+) & DOM Manipulation,"Learn variables, functions, array methods, events, and DOM",Build an interactive task manager with localStorage,CRS-113
+RM-515,Frontend Development,Beginner,4,"Git, GitHub & Async JavaScript","Master Git workflows, Fetch API, and async/await",Create a live weather & news dashboard using public APIs,"CRS-113, CRS-114"
+RM-516,Frontend Development,Intermediate,1,React.js Core & Component Design,"Understand JSX, props, state, and component composition",Build a modular e-commerce product catalog UI,CRS-115
+RM-517,Frontend Development,Intermediate,2,React Hooks & Client-Side Routing,"Master useEffect, custom hooks, and React Router",Develop a multi-page movie & course explorer app,CRS-115
+RM-518,Frontend Development,Intermediate,3,TypeScript Integration,"Add static typing, interfaces, and generics to React apps",Refactor a JavaScript React app into strict TypeScript,CRS-116
+RM-519,Frontend Development,Intermediate,4,Web Accessibility & Automated Testing,Implement WCAG ARIA standards and Jest/Cypress tests,Audit and achieve 95+ Lighthouse Accessibility score,"CRS-119, CRS-120"
+RM-520,Frontend Development,Advanced,1,Global State Management with Redux Toolkit,"Architect scalable stores, async thunks, and RTK Query",Build a real-time collaborative Kanban board,CRS-121
+RM-521,Frontend Development,Advanced,2,Next.js Full-Stack & Server Rendering,"Master App Router, SSR, SSG, and API route handlers",Build an SEO-optimized blog and learning portal,CRS-117
+RM-522,Frontend Development,Advanced,3,Progressive Web Apps & Performance Tuning,"Configure service workers, offline caching, and code splitting",Convert a web app into an installable offline-ready PWA,CRS-122
+RM-523,Backend Development,Beginner,1,Backend Foundations & REST Principles,"Understand HTTP methods, status codes, JSON, and API design",Design a REST API specification in Postman,"CRS-123, CRS-132"
+RM-524,Backend Development,Beginner,2,Python FastAPI / Node.js Express Setup,"Build CRUD endpoints, request validation, and routing",Create a student & course management REST API,"CRS-123, CRS-124"
+RM-525,Backend Development,Beginner,3,Relational Databases & SQL Queries,"Design normalized schemas, primary/foreign keys, and JOINs",Build an inventory database in PostgreSQL/MySQL,CRS-125
+RM-526,Backend Development,Beginner,4,Connecting Backend to Database,Use ORMs (SQLAlchemy/Prisma) and environment variables,Persist CRUD API data in a relational database,"CRS-123, CRS-125"
+RM-527,Backend Development,Intermediate,1,Authentication & Authorization,"Implement password hashing, JWT tokens, and RBAC","Add login, signup, and admin/student roles to an API",CRS-128
+RM-528,Backend Development,Intermediate,2,NoSQL Databases & Caching,Work with MongoDB/Firestore documents and aggregation,Build an activity logging and notification service,CRS-126
+RM-529,Backend Development,Intermediate,3,Dockerizing Backend Applications,Write multi-stage Dockerfiles and Docker Compose setups,Containerize API + PostgreSQL stack locally,CRS-129
+RM-530,Backend Development,Intermediate,4,GraphQL APIs & API Security,"Implement GraphQL schemas, rate limiting, and OWASP defenses","Secure an API against SQLi, XSS, and brute-force attacks","CRS-128, CRS-131"
+RM-531,Backend Development,Advanced,1,Microservices Architecture,Decompose monoliths into independent services with Spring Boot/Node,"Build separate Auth, Course, and Payment microservices",CRS-127
+RM-532,Backend Development,Advanced,2,Distributed Caching & Message Queues,Integrate Redis caching and asynchronous task queues,Implement high-throughput email & report worker queues,CRS-130
+RM-533,Backend Development,Advanced,3,Serverless & Cloud Deployment,Deploy scalable containers and serverless functions on IBM Cloud,Launch a production-ready API with CI/CD & monitoring,CRS-133
+RM-534,Mobile App Development,Beginner,1,Dart Language & OOP Essentials,"Master Dart syntax, collections, null safety, and classes",Build a console-based student grade calculator in Dart,CRS-134
+RM-535,Mobile App Development,Beginner,2,Flutter UI & Core Widgets,"Learn Stateless/Stateful widgets, Row, Column, and Stack",Design a multi-screen onboarding and profile UI,CRS-135
+RM-536,Mobile App Development,Beginner,3,"Navigation, Forms & Input Validation","Implement Navigator routes, TextFormFields, and dialogs",Create a complete registration and login flow,CRS-135
+RM-537,Mobile App Development,Beginner,4,Debugging & APK Build Basics,"Configure Android Studio, ADB, and build release APKs",Test and deploy a demo app on a physical Android phone,"CRS-141, CRS-142"
+RM-538,Mobile App Development,Intermediate,1,REST API Integration & Local Storage,Fetch JSON data with Dio/HTTP and cache with Hive/SQLite,Build an offline-capable tech news reader app,CRS-140
+RM-539,Mobile App Development,Intermediate,2,Firebase Authentication & Cloud Firestore,Integrate email/Google login and real-time Firestore sync,Create a real-time student attendance & notes app,CRS-136
+RM-540,Mobile App Development,Intermediate,3,State Management with Provider / Bloc,Separate UI from business logic using clean architecture,Refactor a multi-screen app using Provider/Bloc,CRS-137
+RM-541,Mobile App Development,Intermediate,4,Native Android with Kotlin & Jetpack Compose,"Understand Android lifecycle, ViewModel, and Room DB",Build a native Android expense tracker,CRS-138
+RM-542,Mobile App Development,Advanced,1,Custom Animations & Polished Micro-UX,"Build Hero transitions, implicit animations, and CustomPaint",Create an interactive animated fitness/study tracker UI,CRS-139
+RM-543,Mobile App Development,Advanced,2,Widget Testing & Performance Profiling,Write automated widget/unit tests and fix frame drops,Achieve smooth 60fps scrolling and 80%+ test coverage,CRS-141
+RM-544,Mobile App Development,Advanced,3,Mobile Security & Play Store Release,"Implement secure token storage, SSL pinning, and AAB signing",Prepare a production App Bundle and Play Store listing,"CRS-142, CRS-144"
+RM-545,Cybersecurity,Beginner,1,Cybersecurity Principles & Threat Landscape,"Master CIA Triad, malware types, and social engineering",Conduct a phishing awareness & risk checklist audit,CRS-145
+RM-546,Cybersecurity,Beginner,2,Networking & Packet Analysis,"Understand TCP/IP, OSI layers, DNS, HTTP/S, and Wireshark",Capture and analyze HTTP vs HTTPS traffic in Wireshark,CRS-146
+RM-547,Cybersecurity,Beginner,3,Linux Administration & Bash Scripting,"Master Linux permissions, processes, cron, and Bash scripts",Write a Bash script to monitor suspicious login attempts,CRS-147
+RM-548,Cybersecurity,Beginner,4,"Governance, Risk & Compliance Basics","Learn ISO 27001 controls, password policies, and MFA",Draft an information security policy for a startup,CRS-155
+RM-549,Cybersecurity,Intermediate,1,Network Defense & Firewalls,"Configure UFW/iptables firewalls, VPNs, and IDS rules",Set up Snort/Suricata alerts in a virtual lab,CRS-148
+RM-550,Cybersecurity,Intermediate,2,Web Application Security (OWASP Top 10),"Exploit and patch SQLi, XSS, and CSRF in test labs",Perform a vulnerability assessment using Burp Suite,CRS-150
+RM-551,Cybersecurity,Intermediate,3,Ethical Hacking & Reconnaissance,"Master Nmap scanning, enumeration, and vulnerability reporting",Write a professional penetration test report on DVWA,CRS-149
+RM-552,Cybersecurity,Intermediate,4,Applied Cryptography & PKI,"Understand AES, RSA, TLS handshakes, and digital certificates",Configure TLS/SSL certificates on a Linux web server,CRS-151
+RM-553,Cybersecurity,Advanced,1,SOC Operations & SIEM Log Analysis,Analyze Windows/Linux event logs and correlate threat alerts,Build threat detection rules in a SIEM lab,CRS-152
+RM-554,Cybersecurity,Advanced,2,Cloud Security & IAM Hardening,"Secure cloud VPCs, storage buckets, and least-privilege IAM",Audit and remediate misconfigured cloud IAM policies,CRS-153
+RM-555,Cybersecurity,Advanced,3,Digital Forensics & Incident Response,Perform memory dump analysis and incident containment,Execute a simulated ransomware incident response playbook,CRS-154
+RM-556,Cloud Computing & DevOps,Beginner,1,Cloud Computing Core Concepts,"Understand IaaS, PaaS, SaaS, regions, and virtualization",Compare deployment architectures for a web startup,CRS-156
+RM-557,Cloud Computing & DevOps,Beginner,2,IBM Cloud & AWS Core Services,"Provision virtual servers, object storage, and IAM users",Host a static website on Cloud Object Storage with IAM,"CRS-157, CRS-163"
+RM-558,Cloud Computing & DevOps,Beginner,3,Linux Server & Networking Essentials,"Manage SSH keys, systemd services, DNS, and security groups",Configure a secure Linux cloud VM running Nginx,CRS-158
+RM-559,Cloud Computing & DevOps,Beginner,4,Git Workflows & Shell Automation,Automate routine server backups and health checks,Write automated server setup and log rotation scripts,CRS-158
+RM-560,Cloud Computing & DevOps,Intermediate,1,Containerization with Docker,Build optimized Docker images and multi-container apps,Containerize a full-stack Python + Redis + DB app,CRS-159
+RM-561,Cloud Computing & DevOps,Intermediate,2,CI/CD Pipelines with GitHub Actions,"Automate linting, testing, and Docker image builds on push",Create an automated CI/CD pipeline deploying to cloud,CRS-160
+RM-562,Cloud Computing & DevOps,Intermediate,3,Kubernetes Orchestration Basics,"Deploy Pods, Services, ConfigMaps, and Ingress controllers",Deploy a scalable microservice app on a Kubernetes cluster,CRS-159
+RM-563,Cloud Computing & DevOps,Intermediate,4,Infrastructure as Code with Terraform,Write declarative Terraform modules to provision cloud infra,Provision a complete VPC and VM cluster using Terraform,CRS-161
+RM-564,Cloud Computing & DevOps,Advanced,1,"Observability, Metrics & Alerting","Implement Prometheus metrics, Grafana dashboards, and logs",Build a real-time latency and error-rate dashboard,CRS-162
+RM-565,Cloud Computing & DevOps,Advanced,2,DevSecOps & Supply Chain Security,Integrate container vulnerability scanning and secret vaults,Add automated Trivy security gates to a CI/CD pipeline,CRS-164
+RM-566,Cloud Computing & DevOps,Advanced,3,SRE Practices & Serverless Scaling,Design auto-scaling serverless apps with SLO error budgets,Architect a fault-tolerant multi-zone cloud system,"CRS-165, CRS-166"
+RM-567,Data Analytics & BI,Beginner,1,Data Literacy & Descriptive Statistics,"Master mean, median, variance, distributions, and data types",Analyze student performance metrics using summary stats,CRS-167
+RM-568,Data Analytics & BI,Beginner,2,Excel Analytics & Power Query,"Build dynamic Pivot Tables, XLOOKUPs, and automated cleanups",Create an interactive monthly sales tracker in Excel,CRS-168
+RM-569,Data Analytics & BI,Beginner,3,SQL Querying for Analysts,"Write SELECT, JOIN, GROUP BY, and CASE statements",Answer 15 business questions from an e-commerce SQL DB,CRS-169
+RM-570,Data Analytics & BI,Beginner,4,KPI Framing & Data Storytelling,Define business metrics and design clear executive slides,Present actionable insights from a retail dataset,"CRS-176, CRS-177"
+RM-571,Data Analytics & BI,Intermediate,1,Advanced SQL & Window Functions,"Master CTEs, RANK, LAG/LEAD, and running totals",Perform customer retention and revenue growth SQL analysis,CRS-169
+RM-572,Data Analytics & BI,Intermediate,2,Python Data Wrangling with Pandas,"Clean messy datasets, handle missing values, and merge tables",Automate a multi-file CSV cleaning pipeline in Python,CRS-170
+RM-573,Data Analytics & BI,Intermediate,3,Interactive BI Dashboards (Power BI / Tableau),"Build star-schema data models, DAX measures, and visuals",Design an executive supply-chain dashboard in Power BI,"CRS-171, CRS-172"
+RM-574,Data Analytics & BI,Intermediate,4,Hypothesis Testing & A/B Experiments,"Run t-tests, chi-square tests, and calculate confidence intervals",Evaluate a website checkout A/B test experiment,CRS-173
+RM-575,Data Analytics & BI,Advanced,1,Dimensional Data Warehousing & ETL,Design fact/dimension tables and scheduled ETL workflows,Build a star-schema warehouse for omnichannel retail,CRS-174
+RM-576,Data Analytics & BI,Advanced,2,Big Data Processing with PySpark,Process large datasets using Spark DataFrames and SQL,Analyze millions of clickstream logs with PySpark,CRS-175
+RM-577,Data Analytics & BI,Advanced,3,End-to-End BI Capstone,"Combine SQL, Python, and Power BI into an automated BI suite",Deliver a full churn & revenue forecasting BI solution,"CRS-170, CRS-171"
+RM-578,UI/UX Design,Beginner,1,Design Thinking & User Empathy,"Learn user-centered design, empathy maps, and problem statements",Conduct 3 user interviews and create user personas,"CRS-178, CRS-179"
+RM-579,UI/UX Design,Beginner,2,Information Architecture & Wireframing,"Create user flows, sitemaps, and low-fidelity wireframes",Wireframe a complete mobile food-delivery user journey,CRS-179
+RM-580,UI/UX Design,Beginner,3,Visual Design Fundamentals,"Master typography, color theory, spacing grids, and hierarchy",Redesign a cluttered landing page with clean visual rules,CRS-182
+RM-581,UI/UX Design,Beginner,4,Figma Basics & Interactive Prototyping,"Build frames, components, and clickable prototype flows",Create an interactive mobile app prototype in Figma,CRS-180
+RM-582,UI/UX Design,Intermediate,1,Figma Auto Layout & Variants,"Master responsive components, constraints, and interactive states",Build a responsive web + mobile navigation component set,CRS-180
+RM-583,UI/UX Design,Intermediate,2,Usability Testing & Heuristic Audits,Run moderated usability tests and evaluate against heuristics,Conduct usability testing on a prototype and iterate fixes,CRS-181
+RM-584,UI/UX Design,Intermediate,3,UX Writing & Inclusive Accessibility,Write clear microcopy and enforce WCAG contrast standards,Audit and upgrade a form flow for accessibility & clarity,"CRS-185, CRS-186"
+RM-585,UI/UX Design,Intermediate,4,Mobile-First UX Patterns,"Design gesture-friendly navigation, bottom sheets, and states",Design a complete fintech UPI payment app interface,CRS-184
+RM-586,UI/UX Design,Advanced,1,Scalable Design Systems & Tokens,Architect color/typography tokens and multi-brand libraries,Publish a documented UI kit & design system in Figma,CRS-183
+RM-587,UI/UX Design,Advanced,2,AI-Accelerated UX Workflows,Use generative AI tools for rapid ideation and developer handoff,Produce dev-ready specs and assets for a SaaS dashboard,CRS-188
+RM-588,UI/UX Design,Advanced,3,UX Portfolio Case Study Mastery,"Structure research, wireframes, testing metrics, and final UI",Publish 2 end-to-end UX case studies on Behance/Notion,CRS-187
+RM-589,Blockchain & Web3,Beginner,1,Blockchain Architecture & Consensus,"Understand blocks, hashing, decentralization, and PoW/PoS",Simulate a basic hash-linked blockchain in Python,CRS-189
+RM-590,Blockchain & Web3,Beginner,2,Applied Cryptography for Web3,"Learn SHA-256, Merkle trees, public/private keys, and wallets",Generate cryptographic signatures and verify transactions,CRS-190
+RM-591,Blockchain & Web3,Beginner,3,Smart Contract Basics & Remix IDE,"Understand EVM execution, gas fees, and basic Solidity",Deploy a simple voting smart contract on a testnet,CRS-191
+RM-592,Blockchain & Web3,Beginner,4,Enterprise Blockchain Use Cases,"Explore supply chain, digital credentials, and finance models",Design a tamper-proof university degree verification flow,CRS-199
+RM-593,Blockchain & Web3,Intermediate,1,Solidity Programming & Token Standards,Write ERC-20 and ERC-721 contracts with OpenZeppelin,Create and deploy a custom utility token and NFT collection,"CRS-191, CRS-195"
+RM-594,Blockchain & Web3,Intermediate,2,Hardhat / Foundry Dev & Testing,"Set up local nodes, automated contract tests, and scripts",Write comprehensive unit tests for a crowdfunding contract,CRS-196
+RM-595,Blockchain & Web3,Intermediate,3,Frontend dApp Integration & IPFS,Connect React apps to wallets via Ethers.js and store on IPFS,Build a decentralized certificate issuer dApp,"CRS-193, CRS-197"
+RM-596,Blockchain & Web3,Intermediate,4,Hyperledger Fabric Enterprise Networks,"Configure permissioned channels, peers, and chaincode",Build a supply-chain tracking network on Hyperledger,CRS-192
+RM-597,Blockchain & Web3,Advanced,1,Smart Contract Security & Auditing,"Identify and prevent reentrancy, overflow, and access bugs",Audit and patch a vulnerable DeFi smart contract,CRS-194
+RM-598,Blockchain & Web3,Advanced,2,Layer 2 Scaling & Zero-Knowledge Proofs,"Explore rollups, state channels, and privacy-preserving proofs",Deploy a dApp on an Ethereum Layer 2 testnet,CRS-198
+RM-599,Blockchain & Web3,Advanced,3,Full-Stack Web3 Capstone,"Combine audited smart contracts, IPFS, and React frontend",Launch a decentralized escrow marketplace on testnet,"CRS-193, CRS-194"
+RM-600,IoT & Embedded Systems,Beginner,1,IoT Architecture & Electronics Basics,"Understand sensors, actuators, voltage, current, and breadboards",Build an LED and temperature sensor circuit on simulator/board,CRS-200
+RM-601,IoT & Embedded Systems,Beginner,2,Embedded C Programming,"Master pointers, bitwise operations, registers, and memory",Write modular C drivers for digital and analog pins,CRS-201
+RM-602,IoT & Embedded Systems,Beginner,3,Arduino & ESP32 Prototyping,"Program GPIO, PWM, ADC, and Wi-Fi connectivity on ESP32",Build a smart room temperature & humidity monitor,CRS-202
+RM-603,IoT & Embedded Systems,Beginner,4,Raspberry Pi & Linux Edge Basics,"Set up Raspberry Pi OS, Python GPIO, and SSH access",Create a Python-based motion-triggered camera logger,CRS-204
+RM-604,IoT & Embedded Systems,Intermediate,1,IoT Protocols: MQTT & HTTP,Implement publish/subscribe messaging with an MQTT broker,Stream live ESP32 sensor telemetry to an MQTT topic,CRS-203
+RM-605,IoT & Embedded Systems,Intermediate,2,IBM Cloud IoT & Node-RED Dashboards,Connect devices to IBM Cloud and build live Node-RED UIs,Create a real-time smart energy monitoring dashboard,CRS-205
+RM-606,IoT & Embedded Systems,Intermediate,3,PCB Design with KiCad,"Design schematics, assign footprints, and route 2-layer PCBs",Design a custom sensor shield PCB and export Gerber files,CRS-209
+RM-607,IoT & Embedded Systems,Intermediate,4,Industrial IoT & Long-Range Networks,"Explore LoRaWAN, Modbus, and industrial telemetry systems",Design an agricultural soil-moisture monitoring architecture,CRS-210
+RM-608,IoT & Embedded Systems,Advanced,1,Real-Time Operating Systems (FreeRTOS),"Implement multi-tasking, queues, mutexes, and interrupts",Build a deterministic multi-sensor controller with FreeRTOS,CRS-206
+RM-609,IoT & Embedded Systems,Advanced,2,Edge AI & TinyML Deployment,Run quantized TensorFlow Lite models on microcontrollers,Deploy a keyword-spotting or vibration-fault TinyML model,CRS-207
+RM-610,IoT & Embedded Systems,Advanced,3,IoT Security & OTA Firmware Updates,"Implement TLS encryption, secure boot, and signed OTA updates","Build a secure, remotely updatable IoT edge node",CRS-208
