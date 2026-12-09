@@ -1,6 +1,12 @@
 import os
 from dotenv import load_dotenv
 
+try:
+    from langchain_ibm import ChatWatsonx
+    _LANGCHAIN_IBM_AVAILABLE = True
+except ImportError:
+    _LANGCHAIN_IBM_AVAILABLE = False
+
 # Automatically load credentials from the root .env file
 load_dotenv(override=True)
 
@@ -30,24 +36,28 @@ def get_ibm_config():
 def generate_granite_response(system_prompt: str, user_prompt: str, max_tokens: int = 900, temperature: float = 0.2) -> str:
     """
     Connects to IBM watsonx.ai Granite Chat Model using credentials from .env.
-    Includes a clean fallback simulator if .env keys are not yet pasted so the UI always works.
+    Includes a clean fallback if .env keys are not yet configured so the UI always works.
     """
     cfg = get_ibm_config()
 
     if not cfg["is_configured"]:
         return (
-            "⚠️ **[Demo Mode — `.env` me IBM API Key & Project ID paste karein]**\n\n"
-            "IBM Granite model abhi offline demo response dikha raha hai. Root folder ki `.env` file me apni "
-            "`WATSONX_API_KEY`, `WATSONX_URL`, aur `WATSONX_PROJECT_ID` paste karte hi live IBM Granite responses shuru ho jayenge!\n\n"
+            "⚠️ **[Demo Mode — IBM API Key & Project ID not configured]**\n\n"
+            "IBM Granite is currently running in offline demo mode. Open the `.env` file in the root folder "
+            "and paste your `WATSONX_API_KEY`, `WATSONX_URL`, and `WATSONX_PROJECT_ID` to enable live IBM Granite responses.\n\n"
             "---\n"
             "**Adaptive AI Mentor Suggestion:**\n"
-            "- Apne weekly milestones ko step-by-step complete karein aur har module ke mini-project ko GitHub par push karein.\n"
-            "- Agar koi topic mushkil lage toh *'Beginner Bridge'* mode on karke foundational concepts revise karein."
+            "- Complete your weekly milestones step by step and push each module's mini-project to GitHub.\n"
+            "- If any topic feels difficult, revisit the foundational concepts before moving on."
+        )
+
+    if not _LANGCHAIN_IBM_AVAILABLE:
+        return (
+            "❌ **Missing dependency:** `langchain-ibm` is not installed.\n\n"
+            "Run `pip install langchain-ibm ibm-watsonx-ai` and restart the app."
         )
 
     try:
-        from langchain_ibm import ChatWatsonx
-
         chat_model = ChatWatsonx(
             model_id=cfg["model_id"],
             url=cfg["url"],
@@ -70,4 +80,7 @@ def generate_granite_response(system_prompt: str, user_prompt: str, max_tokens: 
         return response.content
 
     except Exception as e:
-        return f"❌ **IBM watsonx.ai Connection Error:** `{str(e)}`\n\nKripya `.env` file me apni API Key, URL, aur Project ID verify karein."
+        return (
+            f"❌ **IBM watsonx.ai Connection Error:** `{str(e)}`\n\n"
+            "Please verify your `WATSONX_API_KEY`, `WATSONX_URL`, and `WATSONX_PROJECT_ID` in the `.env` file."
+        )

@@ -27,7 +27,10 @@ PathCraft_Agentic_AI/
    pip install -r requirements.txt
    ```
 2. **Add Your IBM watsonx.ai Credentials:**
-   Open the `.env` file in the root folder and paste your credentials:
+   Copy `.env.example` to `.env` in the root folder, then open it and paste your credentials:
+   ```bash
+   cp .env.example .env
+   ```
    ```env
    WATSONX_API_KEY="your_ibm_cloud_api_key"
    WATSONX_URL="https://us-south.ml.cloud.ibm.com"

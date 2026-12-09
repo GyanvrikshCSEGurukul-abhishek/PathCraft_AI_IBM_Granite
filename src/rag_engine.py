@@ -1,17 +1,21 @@
 import os
 import pandas as pd
+import streamlit as st
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 
 
+@st.cache_data(show_spinner=False)
 def load_datasets():
-    """Loads the 3 structured CSV datasets for RAG retrieval and assessment."""
+    """Loads the 3 structured CSV datasets for RAG retrieval and assessment.
+    Cached so CSVs are read from disk only once per session."""
     courses_df = pd.read_csv(os.path.join(DATA_DIR, "courses_catalog.csv"))
     assess_df = pd.read_csv(os.path.join(DATA_DIR, "assessment_bank.csv"))
     roadmaps_df = pd.read_csv(os.path.join(DATA_DIR, "domain_roadmaps.csv"))
     return courses_df, assess_df, roadmaps_df
 
 
+@st.cache_data(show_spinner=False)
 def get_domains():
     courses_df, _, _ = load_datasets()
     return sorted(courses_df["domain"].unique().tolist())
@@ -54,6 +58,7 @@ def evaluate_skill_level(questions: list, user_answers: dict) -> tuple:
     return level, correct_count, len(questions), round(pct, 1)
 
 
+@st.cache_data(show_spinner=False)
 def retrieve_grounded_context(domain: str, level: str):
     """Retrieves matching courses and structured milestones from CSV datasets for RAG grounding."""
     courses_df, _, roadmaps_df = load_datasets()
@@ -68,7 +73,11 @@ def retrieve_grounded_context(domain: str, level: str):
     elif target_rank == 2:
         filtered_courses = domain_courses[domain_courses["level"].isin(["Intermediate", "Advanced"])]
     else:
-        filtered_courses = domain_courses[domain_courses["level"].isin(["Intermediate", "Advanced"])]
+        filtered_courses = domain_courses[domain_courses["level"].isin(["Advanced", "Intermediate"])]
+
+    # Fallback: if no courses matched the level filter, return all domain courses
+    if filtered_courses.empty:
+        filtered_courses = domain_courses
 
     # Retrieve domain milestones
     domain_milestones = roadmaps_df[

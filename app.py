@@ -146,6 +146,11 @@ if "profile_submitted" not in st.session_state:
     st.session_state.profile_submitted = False
 if "collapse_sidebar_tick" not in st.session_state:
     st.session_state.collapse_sidebar_tick = 0
+# Store domain/hours at roadmap-generation time so Tab 2 metrics reflect the generated plan
+if "roadmap_domain" not in st.session_state:
+    st.session_state.roadmap_domain = ""
+if "roadmap_hours" not in st.session_state:
+    st.session_state.roadmap_hours = 2
 
 # Sidebar — Student Profile & IBM watsonx.ai Status
 ibm_cfg = get_ibm_config()
@@ -333,6 +338,10 @@ with tab1:
         courses_sub, milestones_sub, _ = retrieve_grounded_context(selected_domain, level)
         rag_context = format_rag_context_text(courses_sub, milestones_sub)
 
+        # Snapshot domain and hours at generation time for accurate Tab 2 metrics
+        st.session_state.roadmap_domain = selected_domain
+        st.session_state.roadmap_hours = daily_hours
+
         sys_prompt = (
             "You are PathCraft AI, an expert Agentic AI Career & Course Pathway Coach powered by IBM Granite. "
             "Use ONLY the provided verified course catalog and roadmap milestones to build a realistic, encouraging, "
@@ -360,14 +369,17 @@ with tab1:
 # ==============================================================================
 with tab2:
     active_level = st.session_state.assessed_level or "Beginner"
-    courses_sub, milestones_sub, _ = retrieve_grounded_context(selected_domain, active_level)
+    # Use the domain/hours that were active when the roadmap was generated; fall back to current sidebar values
+    display_domain = st.session_state.roadmap_domain or selected_domain
+    display_hours = st.session_state.roadmap_hours if st.session_state.ai_roadmap else daily_hours
+    courses_sub, milestones_sub, _ = retrieve_grounded_context(display_domain, active_level)
 
     # Top KPI Metrics Row
     c1, c2, c3, c4 = st.columns(4)
     with c1:
         st.markdown(f"<div class='metric-card'><h3>{active_level}</h3><p>Current Skill Level</p></div>", unsafe_allow_html=True)
     with c2:
-        st.markdown(f"<div class='metric-card'><h3>{daily_hours} hrs/day</h3><p>Study Pace</p></div>", unsafe_allow_html=True)
+        st.markdown(f"<div class='metric-card'><h3>{display_hours} hrs/day</h3><p>Study Pace</p></div>", unsafe_allow_html=True)
     with c3:
         completed_count = len([m for m in milestones_sub["milestone_id"] if m in st.session_state.completed_milestones])
         total_m = len(milestones_sub)
@@ -407,28 +419,41 @@ with tab2:
 
     with col_right:
         st.markdown("### ✅ Interactive Milestone Tracker")
-        for _, row in milestones_sub.iterrows():
-            mid = row["milestone_id"]
-            st.markdown(
-                f"""
-                <div class="milestone-card">
-                    <strong>Week {row['week_number']}: {row['module_title']}</strong><br/>
-                    <span style="font-size:0.88rem; color:#334155;">🎯 {row['learning_objectives']}</span><br/>
-                    <span style="font-size:0.84rem; color:#0369a1;">🛠️ <b>Mini-Project:</b> {row['mini_project_task']}</span><br/>
-                    <span style="font-size:0.8rem; color:#64748b;">📚 Catalog Ref: {row['recommended_course_ids']}</span>
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
-            checked = st.checkbox(
-                f"Mark Week {row['week_number']} Complete",
-                value=(mid in st.session_state.completed_milestones),
-                key=f"chk_{mid}_{rc}",
-            )
-            if checked:
-                st.session_state.completed_milestones.add(mid)
-            else:
-                st.session_state.completed_milestones.discard(mid)
+        if milestones_sub.empty:
+            st.info("No milestone data found for this domain and skill level. Complete the quiz in Tab 1 to unlock your personalized milestones.")
+        else:
+            # Build a lookup of course_id → title for resolving CRS codes in milestone cards
+            courses_full_df, _, _ = load_datasets()
+            course_title_map = dict(zip(courses_full_df["course_id"], courses_full_df["title"] + " on " + courses_full_df["platform"]))
+
+            for _, row in milestones_sub.iterrows():
+                mid = row["milestone_id"]
+                # Resolve internal CRS codes to human-readable course titles
+                raw_ids = str(row["recommended_course_ids"])
+                resolved_titles = ", ".join(
+                    course_title_map.get(cid.strip(), cid.strip())
+                    for cid in raw_ids.split(",")
+                )
+                st.markdown(
+                    f"""
+                    <div class="milestone-card">
+                        <strong>Week {row['week_number']}: {row['module_title']}</strong><br/>
+                        <span style="font-size:0.88rem; color:#334155;">🎯 {row['learning_objectives']}</span><br/>
+                        <span style="font-size:0.84rem; color:#0369a1;">🛠️ <b>Mini-Project:</b> {row['mini_project_task']}</span><br/>
+                        <span style="font-size:0.8rem; color:#64748b;">📚 {resolved_titles}</span>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+                checked = st.checkbox(
+                    f"Mark Week {row['week_number']} Complete",
+                    value=(mid in st.session_state.completed_milestones),
+                    key=f"chk_{mid}_{rc}",
+                )
+                if checked:
+                    st.session_state.completed_milestones.add(mid)
+                else:
+                    st.session_state.completed_milestones.discard(mid)
 
 # ==============================================================================
 # TAB 3: ADAPTIVE AI MENTOR CHAT (DYNAMIC RE-PLANNER)
@@ -438,23 +463,28 @@ with tab3:
     st.write(f"Ask IBM Granite to adjust **{active_student_name}**'s study pace, simplify difficult topics, or add new projects:")
     st.caption("💡 Tip: All recommended courses come from your verified knowledge base—view full course links anytime in Tab 4.")
 
-    # Quick Action Chips
+    # Quick Action Chips — stored in session_state to survive the rerun triggered by button click
+    if "pending_quick_prompt" not in st.session_state:
+        st.session_state.pending_quick_prompt = None
+
     q_col1, q_col2, q_col3 = st.columns(3)
-    quick_prompt = None
     with q_col1:
         if st.button("🐢 Make Pace Slower & Easier", use_container_width=True):
-            quick_prompt = "This roadmap feels a bit fast and challenging. Please add beginner bridge steps and slow down the weekly pace in very simple English."
+            st.session_state.pending_quick_prompt = "This roadmap feels a bit fast and challenging. Please add beginner bridge steps and slow down the weekly pace in very simple English."
     with q_col2:
         if st.button("⚡ Fast-Track for Internship", use_container_width=True):
-            quick_prompt = "I need to get ready for internship interviews in 3 weeks. Please fast-track this roadmap and highlight top-priority projects in simple English."
+            st.session_state.pending_quick_prompt = "I need to get ready for internship interviews in 3 weeks. Please fast-track this roadmap and highlight top-priority projects in simple English."
     with q_col3:
         if st.button("🛠️ Suggest Capstone Project", use_container_width=True):
-            quick_prompt = f"Suggest a unique, resume-worthy capstone project idea and recommended tech stack in {selected_domain} using simple, beginner-friendly language."
+            st.session_state.pending_quick_prompt = f"Suggest a unique, resume-worthy capstone project idea and recommended tech stack in {selected_domain} using simple, beginner-friendly language."
 
     for msg in st.session_state.chat_history:
         with st.chat_message(msg["role"]):
             st.markdown(msg["content"])
 
+    # Consume the pending quick prompt (set by button) or use the chat input
+    quick_prompt = st.session_state.pending_quick_prompt
+    st.session_state.pending_quick_prompt = None
     user_msg = st.chat_input("Ask your AI mentor to adapt your roadmap or explain any concept...", key=f"chat_in_{rc}") or quick_prompt
 
     if user_msg:
@@ -491,8 +521,8 @@ with tab3:
 # TAB 4: VERIFIED COURSE CATALOG EXPLORER
 # ==============================================================================
 with tab4:
-    st.subheader("📚 Verified Course & Resource Knowledge Base (110 Courses)")
     courses_df, _, _ = load_datasets()
+    st.subheader(f"📚 Verified Course & Resource Knowledge Base ({len(courses_df)} Courses)")
 
     f1, f2, f3 = st.columns(3)
     with f1:
