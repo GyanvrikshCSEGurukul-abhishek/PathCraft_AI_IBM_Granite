@@ -41,3 +41,48 @@ PathCraft_Agentic_AI/
    ```bash
    streamlit run app.py
    ```
+
+## Project  Screenshot
+
+![1st Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/01.png)
+
+![2nd Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/02.png)
+
+![3rd Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/03.png)
+
+![4th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/04.png)
+
+![5th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/05.png)
+
+![6th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/06.png)
+
+![7th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/07.png)
+
+![8th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/08.png)
+
+![9th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/09.png)
+
+![10th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/10.png)
+
+![11th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/11.png)
+
+![12th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/12.png)
+
+![13th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/13.png)
+
+![14th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/14.png)
+
+![15th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/15.png)
+
+![16th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/16.png)
+
+![17th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/17.png)
+
+![18th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/18.png)
+
+![19th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/19.png)
+
+![20th Screenshot](https://raw.githubusercontent.com/GyanvrikshCSEGurukul-abhishek/PathCraft_AI_IBM_Granite/b165b44e1038af8cc24672bcb8f4bf02f872008c/project%20screenshot/20.png)
+
+
+
